@@ -209,6 +209,9 @@ The dashboard includes:
 
 The dashboard can be run locally using: streamlit run dashboard.py
 
+The Streamlit dashboard for this project has been deployed online.
+
+[View Live Dashboard](https://hse-healthcare-data-quality-project-drdxidmxntmbs6goxu7x55.streamlit.app/)
 ## Project Outputs
 
 The project produces:
@@ -220,7 +223,7 @@ The project produces:
 - data_quality_report.txt
 - dashboard.py
 - test_cleaning.py
-
+- Deployed Streamlit dashboard: [View here](https://hse-healthcare-data-quality-project-drdxidmxntmbs6goxu7x55.streamlit.app/)
 ## What I Learned
 
 What I learned from this project is that Python and SQL can work/be used together in a workflow, and in this case it was in a healthcare-style workflow.
