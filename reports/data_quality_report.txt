@@ -1,0 +1,44 @@
+Synthetic HSE-Style Healthcare Data Quality Report
+
+Project purpose:
+The purpose of this project is to simulate a healthcare data quality and migration preparation workflow, using synthetic HSE-style outpatient refrral data.
+This data is not real world information.
+
+Original raw record count: 362
+Final cleaned record count: 202
+Total records removed: 160
+
+Issues found before cleaning:
+- Fully duplicated rows: 12
+- Duplicate referral IDs: 21
+- Missing referral IDs: 5
+- Missing patient IDs: 6
+- Invalid or missing dates of birth after parsing: 9
+- Invalid or missing referral dates after parsing: 8
+- Appointment dates before referral dates: 4
+
+Cleaning and preprocessing actions completed:
+- Removed fully duplicated rows
+- Removed duplicate referral IDs
+- Removed records missing critical migration fields
+- Standardised names, email addresses, gender values, HSE areas, hospital names, departments, referral priorities, and referral statuses
+- Converted mixed date formats into a consistent format
+- Created age and days_to_appointment fields
+- Marked appointment dates before referral dates as missing
+- Filled non-critical missing values for email, phone, and consultant code
+- Added a migration_status field
+- Exported a cleaned migration-ready dataset
+
+Records removed during key cleaning stages:
+- Missing critical fields removed: 139
+- Invalid age records removed: 0
+
+Validation after cleaning:
+- Duplicate referral IDs remaining: 0
+- Missing critical values remaining: 0
+
+Final output files:
+- data/raw_hse_referrals.csv
+- data/cleaned_hse_referrals.csv
+- hse_referrals.db
+- reports/data_quality_report.txt
