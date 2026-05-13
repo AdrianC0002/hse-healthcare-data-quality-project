@@ -191,6 +191,8 @@ The tests focus on reusable cleaning functions, such as:
 - checking that invalid dates are handled as missing values
 - checking that text values can be cleaned consistently
 
+Command to test: python -m pytest
+
 ## Streamlit Dashboard
 
 A dashboard was created to display a visual representation of the cleaned data.
