@@ -240,6 +240,6 @@ I learned how to:
 
 Future improvements could include:
 
-adding more unit tests
-adding logging
-improving the dashboard design
+- adding more unit tests
+- adding logging
+- improving the dashboard design
